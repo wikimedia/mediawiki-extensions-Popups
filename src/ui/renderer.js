@@ -332,10 +332,7 @@ function hide( preview ) {
 		'mwe-popups-fade-out-down' :
 		'mwe-popups-fade-out-up';
 
-	// Classes documented above
-	// eslint-disable-next-line mediawiki/class-doc
 	preview.el.classList.remove( fadeInClass );
-	// eslint-disable-next-line mediawiki/class-doc
 	preview.el.classList.add( fadeOutClass );
 
 	return waitModule.wait( 150 ).then( () => {
