@@ -84,8 +84,9 @@ class PopupsGadgetsIntegrationTest extends MediaWikiIntegrationTestCase {
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [] );
+			->method( 'getGadgetById' )
+			->with( self::NAV_POPUPS_GADGET_NAME )
+			->willReturn( null );
 
 		$this->executeConflictsWithNavPopupsGadgetSafeCheck( $user, $this->getConfig(),
 			$gadgetRepoMock, self::GADGET_DISABLED );
@@ -107,37 +108,12 @@ class PopupsGadgetsIntegrationTest extends MediaWikiIntegrationTestCase {
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ self::NAV_POPUPS_GADGET_NAME ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
+			->method( 'getGadgetById' )
 			->with( self::NAV_POPUPS_GADGET_NAME )
 			->willReturn( $gadgetMock );
 
 		$this->executeConflictsWithNavPopupsGadgetSafeCheck( $user, $this->getConfig(),
 			$gadgetRepoMock, self::GADGET_ENABLED );
-	}
-
-	/**
-	 * Test the edge case when GadgetsRepo::getGadget throws an exception
-	 * @covers ::conflictsWithNavPopupsGadget
-	 */
-	public function testConflictsWithNavPopupsGadgetWhenGadgetNotExists() {
-		$this->checkRequiredDependencies();
-
-		$user = $this->createMock( UserIdentity::class );
-
-		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ self::NAV_POPUPS_GADGET_NAME ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
-			->with( self::NAV_POPUPS_GADGET_NAME )
-			->willThrowException( new InvalidArgumentException() );
-
-		$this->executeConflictsWithNavPopupsGadgetSafeCheck( $user, $this->getConfig(),
-			$gadgetRepoMock, self::GADGET_DISABLED );
 	}
 
 	/**
@@ -158,10 +134,7 @@ class PopupsGadgetsIntegrationTest extends MediaWikiIntegrationTestCase {
 
 		$gadgetRepoMock = $this->createMock( GadgetRepo::class );
 		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadgetIds' )
-			->willReturn( [ $sanitized ] );
-		$gadgetRepoMock->expects( $this->once() )
-			->method( 'getGadget' )
+			->method( 'getGadgetById' )
 			->with( $sanitized )
 			->willReturn( $gadgetMock );
 

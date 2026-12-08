@@ -53,17 +53,6 @@ class PopupsGadgetsIntegration {
 	 * @param UserIdentity $user User whose gadget settings are checked
 	 */
 	public function conflictsWithNavPopupsGadget( UserIdentity $user ): bool {
-		if ( $this->gadgetRepo ) {
-			$match = array_search( $this->navPopupsGadgetName, $this->gadgetRepo->getGadgetIds() );
-			if ( $match !== false ) {
-				try {
-					return $this->gadgetRepo->getGadget( $this->navPopupsGadgetName )
-						->isEnabled( $user );
-				} catch ( \InvalidArgumentException ) {
-					return false;
-				}
-			}
-		}
-		return false;
+		return $this->gadgetRepo?->getGadgetById( $this->navPopupsGadgetName )?->isEnabled( $user ) ?? false;
 	}
 }
