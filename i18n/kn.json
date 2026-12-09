@@ -1,8 +1,11 @@
 {
 	"@metadata": {
 		"authors": [
-			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ"
+			"ಮಲ್ನಾಡಾಚ್ ಕೊಂಕ್ಣೊ",
+			"Srf123"
 		]
 	},
-	"popups-settings-save": "ಉಳಿಸಿ"
+	"popups-settings-save": "ಉಳಿಸಿ",
+	"popups-settings-help-ok": "ಮುಗಿಯಿತು",
+	"popups-settings-cancel": "ರದ್ದುಮಾಡಿ"
 }
