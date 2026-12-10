@@ -1,12 +1,29 @@
 {
 	"@metadata": {
 		"authors": [
-			"Fierodelveneto"
+			"Fierodelveneto",
+			"Vajotwo"
 		]
 	},
-	"popups-message": "Previxuałixasion",
+	"popups-message": "Anteprime",
+	"popups-desc": "Mostra fenestrełe de anteprima co l’utensa ła pasa co’l puntador sora un łigamento",
+	"popups-settings-title": "Anteprime",
+	"popups-settings-option-page": "Anteprime de łe pàjine",
+	"popups-settings-option-page-description": "Varda anteprime ràpide de un argomento mentre che te łèxi na pàjina.",
+	"popups-settings-option-reference": "Anteprime de łe referense",
+	"popups-settings-option-reference-description": "Varda anteprime ràpide de na referensa mentre che te łèxi na pàjina.",
+	"popups-settings-save": "Salva",
+	"popups-settings-help-ok": "Fato",
+	"popups-settings-cancel": "Anuła",
+	"popups-settings-help": "Te połi riativar łe anteprime co un łigamento in fondo a ła pàjina.",
+	"popups-settings-enable": "Canbia łe inpostasion de łe anteprime",
+	"popups-settings-icon-gear-title": "Canbia łe inpostasion de łe anteprime de łe pàjine",
 	"popups-preview-no-preview": "A ghe xé sta on eror in tel cargamento de sta anteprima.",
 	"popups-preview-footer-read": "Nar in sta pàjina",
 	"popups-preview-disambiguation": "Sto titoło el se rifarise a pì de na pàjina. Ła xe na dexanbìgua",
-	"popups-preview-disambiguation-link": "Varda pàjine che ghe someja"
+	"popups-preview-disambiguation-link": "Varda pàjine che ghe someja",
+	"prefs-reading": "Preferense de letura",
+	"popups-prefs-optin": "Àtiva łe anteprime de łe pàjine (mostra anteprime ràpide de un argomento mentre che te łèxi na pàjina)",
+	"popups-prefs-disable-nav-gadgets-info": "Te ghe da [[$1|desativar el gadget Navigation popups]] inte łe preferense dei gadget par ativar łe anteprime de łe pàjine.",
+	"popups-prefs-conflicting-gadgets-info": "Çerti gadget e altre personałixasion łe poł influir so łe prestasion de sta funsion. Se te ghè problemi, controła i to gadget e i to script utensa, conpresi cuełi głobałi."
 }
