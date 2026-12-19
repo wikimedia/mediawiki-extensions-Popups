@@ -1,11 +1,9 @@
 import fs from 'fs';
-import { dirname } from 'path';
-import { fileURLToPath } from 'url';
 import { createApiClient } from 'wdio-mediawiki/Api';
 import Page from 'wdio-mediawiki/Page';
-import { waitForModuleState } from 'wdio-mediawiki/Util';
+import { dirname, waitForModuleState } from 'wdio-mediawiki/Util';
 
-const baseDir = dirname( fileURLToPath( import.meta.url ) );
+const baseDir = dirname( import.meta.url );
 
 const TEST_PAGE_POPUPS_TITLE = 'Page popups test page';
 const POPUPS_SELECTOR = '.mwe-popups';
