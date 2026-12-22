@@ -7,7 +7,8 @@
 			"Hanna Tardos",
 			"Tacsipacsi",
 			"Teemeah",
-			"Tgr"
+			"Tgr",
+			"Dj"
 		]
 	},
 	"popups-message": "Előnézetek",
@@ -16,6 +17,7 @@
 	"popups-settings-option-page": "Engedélyezés",
 	"popups-settings-option-page-description": "Gyors előnézetek megjelenítése, miközben olvasod az oldalt.",
 	"popups-settings-option-reference": "Forráshivatkozás-előnézetek",
+	"popups-settings-option-reference-description": "A hivatkozások gyors előnézetének megjelenítése a lap olvasása közben.",
 	"popups-settings-save": "Mentés",
 	"popups-settings-help-ok": "Kész",
 	"popups-settings-cancel": "Mégse",

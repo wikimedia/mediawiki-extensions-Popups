@@ -1,14 +1,29 @@
 {
 	"@metadata": {
 		"authors": [
-			"Saraiki"
+			"Saraiki",
+			"Tauqeerkhansurani"
 		]
 	},
+	"popups-message": "پیش نظارے",
+	"popups-desc": "جݙاں ورتݨ آلا لنک تے ہوور کریندے تاں جھلک پاپ اپ ݙکھیندے",
 	"popups-settings-title": "پیشگی ݙکھالے",
 	"popups-settings-option-page": "ورقے دے پیشگی ݙکھالے",
+	"popups-settings-option-page-description": "صفحہ پڑھدے ہوئے موضوع دی تیز جھلک گھنو۔",
+	"popups-settings-option-reference": "حوالہ جھلکاں",
+	"popups-settings-option-reference-description": "صفحہ پڑھدے ہوئے حوالے دی تیز جھلک گھنو۔",
 	"popups-settings-save": "بچاؤ",
 	"popups-settings-help-ok": "تھی ڳیا",
 	"popups-settings-cancel": "منسوخ",
+	"popups-settings-help": "تساں صفحے دے فوٹر وچ لنک ورت تے جھلکاں ول چالو کر سڳدے ہو۔",
+	"popups-settings-enable": "جھلک سیٹنگاں ترمیم کرو",
+	"popups-settings-icon-gear-title": "صفحہ جھلک سیٹنگاں بدلو",
+	"popups-preview-no-preview": "اے جھلک ݙکھاوݨ وچ مسئلہ آیا",
 	"popups-preview-footer-read": "ایں ورقے تے ون٘ڄو",
-	"popups-preview-disambiguation-link": "رلدے ملدے ورقے ݙیکھو"
+	"popups-preview-disambiguation": "اے عنوان ہک توں زیادہ صفحیاں نال تعلق رکھدے",
+	"popups-preview-disambiguation-link": "رلدے ملدے ورقے ݙیکھو",
+	"prefs-reading": "پڑھݨ دیاں ترجیحاں",
+	"popups-prefs-optin": "صفحہ جھلکاں فعال کرو (صفحہ پڑھدے ہوئے موضوع دی تیز جھلک گھنو)",
+	"popups-prefs-disable-nav-gadgets-info": "صفحہ جھلکاں فعال کرݨ کیتے تہاکوں اپݨیاں گیجٹس ترجیحاں وچ [[$1|Navigation popups گیجٹ غیر فعال کرݨا]] پوسی۔",
+	"popups-prefs-conflicting-gadgets-info": "کجھ گیجٹس تے ٻیاں کسٹمائزیشنز ایں خصوصیت دی کارکردگی تے اثر پا سڳدیاں ہن۔ جے تہاکوں مسئلے پیش آون تاں مہربانی کر تے اپݨے گیجٹس تے ورتݨ آلے سکرپٹس دا جائزہ گھنو، جنھاں وچ عالمی وی شامل ہن۔"
 }
